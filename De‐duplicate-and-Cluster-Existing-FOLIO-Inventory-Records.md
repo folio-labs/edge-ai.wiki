@@ -1,4 +1,3 @@
-# De-duplicate and Cluster Existing FOLIO Inventory Records
 For this use case, use LLMs to cluster and de-duplicate FOLIO Inventory records
 (Instances, Holdings, and Items) with both a single institution's collections as 
 well as combined union catalog for a consortium of libraries. 
