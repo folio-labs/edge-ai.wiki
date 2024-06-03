@@ -1,4 +1,3 @@
-# Automated Metadata Generation and Enrichment
 Using LLMs to automate the generation of metadata for items in libraries 
 collections or enriching existing metadata has been identified as a promising
 [use case][ARL_SURVEY].
