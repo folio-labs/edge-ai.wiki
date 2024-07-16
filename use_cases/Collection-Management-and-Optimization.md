@@ -7,3 +7,4 @@ off-site facilities based on usage and other metrics.
 
 ## Resources
 
+* R-Moreno, M. D., Castaño, B., Barrero, D. F., & Hellín, A. M. (2014). Efficient services management in libraries using AI and wireless techniques. Expert Systems with Applications, 41(17), 7904-7913.
