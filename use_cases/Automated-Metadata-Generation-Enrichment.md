@@ -13,6 +13,34 @@ collections or enriching existing metadata has been identified as a promising
 [ARL_SURVEY]: https://www.arl.org/wp-content/uploads/2024/03/Evolving-AI-Strategies-in-Libraries.pdf
 
 
+## Possible Workflow
+This diagram illustrates the expected workflow for using `edge-ai`, FOLIO, and the [Apache Airflow](https://airflow.apache.org/) workflow engine.
+
+### Metadata Generation from Textual Prompt
+```mermaid
+graph TD;
+  FOLIO[FOLIO UI]-->eai[edge-ai API];
+  nb[Notebook]-->eai[edge-ai API];
+  cmdline[Command Line]-->eai[edge-ai API];
+  eai[edge-ai API]-->chgpt[Chat GPT];
+  eai[edge-ai API]-->claude[Claude];
+  eai[edge-ai API]-->goog[Google Gemini];
+  eai[edge-ai API]-->local[Local Llama];
+  chgpt[Chat GPT]-->eai2[edge-ai API];
+  claude[Claude]-->eai2[edge-ai API];
+  goog[Google Gemini]-->eai2[edge-ai API];
+  local[Local Llama]-->eai2[edge-ai API];
+  eai2[edge-ai API]-->airflow1[Airflow DAG];
+  airflow1[Airflow DAG setup]-->airflow2[Airflow Record Enhancement];
+  airflow2[Airflow Record Enhancement]-->FOLIO1[FOLIO API];
+  FOLIO1[FOLIO API]-->airflow3[Airflow Response];
+  airflow3[Airflow Response]-->eai3[edge-ai API];
+  eai3[edge-ai API]-->FOLIO2[FOLIO UI];
+  eai3[edge-ai API]-->nb2[Notebook];
+  eai3[edge-ai API]-->cmdline2[Command Line];
+```
+
+### Metadata Generation from uploaded Images
 ## Resources
 
 * Saccucci, C., & Salaba, A. (2021). Introduction to artificial intelligence (AI) and automated processes for subject access. Cataloging & Classification Quarterly, 59(8), 699-701.
