@@ -7,6 +7,11 @@ off-site facilities based on usage and other metrics.
 - What privacy implications are there for training the model with user data?
 - How might a LLM interact with a similar system in a consortium to determine collection priorities?
 
+## Stakeholders
+
+## Requirements
+
+## Possible Workflow
 
 ## Resources
 
