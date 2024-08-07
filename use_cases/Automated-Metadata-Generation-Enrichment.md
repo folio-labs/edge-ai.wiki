@@ -12,6 +12,9 @@ collections or enriching existing metadata has been identified as a promising
 
 [ARL_SURVEY]: https://www.arl.org/wp-content/uploads/2024/03/Evolving-AI-Strategies-in-Libraries.pdf
 
+## Stakeholders
+
+## Requirements
 
 ## Possible Workflow
 This diagram illustrates the expected workflow for using `edge-ai`, FOLIO, and the [Apache Airflow](https://airflow.apache.org/) workflow engine.
