@@ -7,3 +7,9 @@ well as combined union catalog for a consortium of libraries.
 - Is there an opportunity to coordinate with other libraries (both FOLIO and other ILSs) to share the 
   models and approaches? 
 - What opportunities exist for the larger organizations (OCLC, POD, Blue Core, etc) for collaboration?
+
+## Stakeholders
+
+## Requirements
+
+## Possible Workflows
