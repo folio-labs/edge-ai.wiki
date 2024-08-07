@@ -6,6 +6,9 @@ Information Discovery.
 - How can AI more readily search non-traditional media forms, like datasets, or search within resources like video to enhance retrieval?
 - What ethical implications are there for incorporating an AI chatbot into a Discovery layer?
 
+## Stakeholders
+## Requirements
+## Possible Workflow
 
 ## Resources
 
