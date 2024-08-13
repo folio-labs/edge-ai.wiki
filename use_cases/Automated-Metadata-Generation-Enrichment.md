@@ -19,9 +19,6 @@ collections or enriching existing metadata has been identified as a promising
 ## Possible Workflow
 This diagram illustrates the expected workflow for using `edge-ai`, FOLIO, and the [Apache Airflow](https://airflow.apache.org/) workflow engine.
 
-<img width="1086" alt="Instance Generation DAG Graph" src="https://github.com/user-attachments/assets/efaf030e-48d1-4ccb-842f-5a6c4aa076c9">
-
-
 
 ### Metadata Generation from Textual Prompt
 ```mermaid
@@ -73,9 +70,10 @@ graph TD;
   eai3[edge-ai API]-->nb2[Notebook];
   eai3[edge-ai API]-->cmdline2[Command Line];
 ```
+### Screenshot of DAG
+<img width="1086" alt="Instance Generation DAG Graph" src="https://github.com/user-attachments/assets/efaf030e-48d1-4ccb-842f-5a6c4aa076c9">
 
 ## Resources
-
 * Saccucci, C., & Salaba, A. (2021). Introduction to artificial intelligence (AI) and automated processes for subject access. Cataloging & Classification Quarterly, 59(8), 699-701.
 
 * Owens, N., & Thomas, C. (2019). The future of cataloging in a FOLIO environment. The Serials Librarian, 76(1-4), 66-71.
