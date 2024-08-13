@@ -19,6 +19,10 @@ collections or enriching existing metadata has been identified as a promising
 ## Possible Workflow
 This diagram illustrates the expected workflow for using `edge-ai`, FOLIO, and the [Apache Airflow](https://airflow.apache.org/) workflow engine.
 
+<img width="1086" alt="Instance Generation DAG Graph" src="https://github.com/user-attachments/assets/efaf030e-48d1-4ccb-842f-5a6c4aa076c9">
+
+
+
 ### Metadata Generation from Textual Prompt
 ```mermaid
 graph TD;
