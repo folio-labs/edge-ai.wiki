@@ -1,4 +1,13 @@
-## Use Cases
+## Model-Context-Protocol (MCP)
+Currently edge-ai supports [MCP](https://modelcontextprotocol.io/) with 
+[FastAPI MCP](https://github.com/tadata-org/fastapi_mcp). As an experiment, 
+[Claude Code](https://code.claude.com/docs/en/overview) was initialized in the 
+edge-ai repository and prompted for designs of a FOLIO MCP service based on the
+existing these [API endpoints](https://dev.folio.org/reference/api/endpoints/).
+
+This is the resulting [document](mcp/MCP_IMPLEMENTATION_PLANS).
+
+## Use Cases for WOLFcon 2024
 
 1. [Analysis and Management Financial Orders and Invoices](https://github.com/folio-labs/edge-ai/wiki/Analysis-and-Management-Financial-Orders-and-Invoices)
 1. [Automated Metadata Generation Enrichment](https://github.com/folio-labs/edge-ai/wiki/Automated-Metadata-Generation-Enrichment)
