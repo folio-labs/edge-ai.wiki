@@ -4,8 +4,7 @@ Currently edge-ai supports [MCP](https://modelcontextprotocol.io/) with
 [Claude Code](https://code.claude.com/docs/en/overview) was initialized in the 
 edge-ai repository and prompted for designs of a FOLIO MCP service based on the
 existing these [API endpoints](https://dev.folio.org/reference/api/endpoints/).
-
-This is the resulting [document](mcp/MCP_IMPLEMENTATION_PLANS).
+This is the resulting [document](https://github.com/folio-labs/edge-ai/wiki/MCP%E2%80%90Implementation%E2%80%90Plans).
 
 ## Use Cases for WOLFcon 2024
 
